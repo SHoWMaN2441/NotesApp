@@ -1,4 +1,4 @@
-const API = 'notesapp-production-31bc.up.railway.app';
+const API = 'http://localhost:5000/api/notes';
 
 const handleResponse = async (res: Response) => {
   if (!res.ok) {
